@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.joblib.bak
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.tanstack/
+.vite/

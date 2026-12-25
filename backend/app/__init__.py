@@ -1,0 +1,1 @@
+"""WeldTracker AI backend package."""
